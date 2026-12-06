@@ -34,7 +34,7 @@ def validate(skill):
     if len(fields['description'].strip()) < 25 or len(body.splitlines()) >= 500:
         raise ValueError('Description too short or body too large')
     manifest = json.loads((skill / 'manifest.json').read_text(encoding='utf-8'))
-    if manifest['name'] != 'kw' or manifest['version'] != '0.1.0':
+    if manifest['name'] != 'kw' or manifest['version'] != '0.2.0':
         raise ValueError('Unexpected package identity')
     actual = payload_files(skill)
     if manifest['files_sha256'] != actual:
