@@ -1,5 +1,7 @@
 # Especificação e arquitetura
 
+Antes de ampliar o produto, identificar problema, usuários, resultado esperado e como seu sucesso será observado. Priorizar entregas por valor, risco e dependência; manter roadmap curto quando houver múltiplas etapas. Não inventar demanda, entrevistas ou métricas observadas. Separar hipótese de produto de requisito confirmado e validação técnica de aceitação pelo usuário.
+
 1. Ler comportamento atual, contratos públicos e decisões existentes. Separar pedido confirmado, hipótese reversível e pendência bloqueadora.
 2. Descrever resultado do usuário, fora de escopo e restrições de custo, dados, ambiente e compatibilidade. Para correção pequena, registrar brevemente; não exigir PRD completo.
 3. Para trabalho extenso, criar `docs/kw/especificacao.md` com requisitos numerados e critérios de aceite. Incluir entrada, condição, ação, resultado, falhas e permissões relevantes. Não transformar sugestões em requisitos.
