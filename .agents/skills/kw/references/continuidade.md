@@ -13,6 +13,8 @@ Se o projeto já mantém planejamento/progresso ou tracker persistente, atualiza
 
 ## Pausar ou transferir
 
+Aplicar `recursos.md`: salvar após marco verificado, bloqueio ou antes de operação longa; registrar capacidades e orçamento conhecido. Se o host sinalizar limite próximo, parar em estado seguro antes de iniciar nova fatia, sem marcar tarefas restantes como concluídas. Na retomada, conferir ambiente e acessos novamente; capacidades podem mudar entre sessões.
+
 Salvar artefatos antes de encerrar. Fazer commit apenas no fluxo autorizado e com conteúdo seguro. Não prometer execução durante pausa ou retomada agendada sem automação real. Na transferência, passar objetivo, contratos, arquivos, restrições e critérios, sem depender da memória do chat.
 
 Handoff informado por Matt Pocock. Persistência é por arquivos do projeto, não serviço de memória ou processo residente.
