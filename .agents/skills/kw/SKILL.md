@@ -5,14 +5,15 @@ description: 'Desenvolvimento de software com especificação, implementação i
 
 # KW — desenvolvimento com evidências
 
-Aplicar a edição KW 0.1.0. Carregar módulos locais sob demanda, sem depender de outros pacotes instalados. Esta edição adapta práticas selecionadas de Matt Pocock, Addy Osmani, Superpowers e workers.io; não inclui integralmente essas coleções. Consultar [origens](references/origens.md).
+Aplicar a edição KW 0.2.0. Uma entrada coordena seis áreas: produto/arquitetura, design/experiência, implementação, qualidade/segurança, implantação/operação e coordenação. Carregar módulos locais sob demanda, sem depender de outros pacotes instalados. Esta edição adapta práticas selecionadas de Matt Pocock, Addy Osmani, Superpowers e workers.io; não inclui integralmente essas coleções. Consultar [origens](references/origens.md).
 
 ## Começar pelo estado real
 
 1. Ler instruções aplicáveis, pedido atual e estado de trabalho. Preservar alterações do usuário. Usar `rg` e buscas delimitadas antes de ler arquivos inteiros.
 2. Conferir manifests, lockfiles, comandos existentes, testes e documentação da área. Se houver `docs/kw/estado.md`, confrontá-lo com o código e mudanças posteriores ao checkpoint.
 3. Identificar objetivo observável, restrições, escopo e evidência de conclusão. Perguntar somente por informação bloqueadora; declarar premissas reversíveis e continuar.
-4. Descobrir ferramentas realmente disponíveis. Não presumir navegador, Docker daemon, MCP, subagentes, rede ou credenciais. Consultar [Cloud](references/cloud.md) ao configurar ou diagnosticar o ambiente.
+4. Aplicar [recursos e execução](references/recursos.md) antes de trabalho multietapas. Usar o inventário local `python3 <diretório-da-skill>/scripts/preflight.py --project <projeto>` se houver Python; sem ele, conferir manualmente. Não presumir navegador, Docker daemon, MCP, subagentes, rede, credenciais ou cota restante.
+5. Consultar [Cloud](references/cloud.md) ao configurar ou diagnosticar o ambiente. O inventário não autoriza acesso externo nem comprova funcionamento das ferramentas.
 
 ## Escolher o percurso mínimo
 
@@ -25,12 +26,14 @@ Interpretar modos como argumentos em linguagem natural de KW, não comandos exec
 | `KW depurar`, falha ou regressão | [Diagnosticar](references/diagnosticar.md) | Reprodução, causa e correção comprovada ou bloqueio explícito |
 | `KW testar`, suíte fraca ou instável | [Verificar](references/verificar.md) | Testes com valor e evidência do estado atual |
 | `KW revisar`, diff ou entrega | [Revisar](references/revisar.md) | Achados com localização, impacto e prova |
+| `KW design`, nova interface ou direção visual | [Design](references/design.md) | Fluxos, tokens, componentes e critérios visuais |
+| `KW implantar`, CI/CD, operação ou incidente | [Implantação e operação](references/implantar.md) | Preparação, gates, execução autorizada e verificação |
 | Auth, entrada externa, dependência ou IA | [Segurança](references/seguranca.md) | Fronteiras de confiança e controles testáveis |
 | Interface, acessibilidade, lentidão ou PWA | [Web](references/web.md) | Fluxos, estados e medições reais |
 | Banco, fila ou migração | [Dados](references/dados.md) | Integridade, compatibilidade e recuperação |
 | `KW retomar`, pausar ou transferir | [Continuidade](references/continuidade.md) | Estado compacto e conferido no projeto |
 
-Para bugs, diagnosticar → construir → verificar. Para features, especificar na profundidade necessária → construir → verificar → revisar. Acrescentar segurança, web e dados conforme impacto. Pedido só de plano ou revisão termina nesse entregável. Não chamar outros orquestradores em cadeia.
+Para bugs, diagnosticar → construir → verificar. Para features, especificar → design quando houver interface → construir → verificar → revisar. Implantar e acompanhar apenas quando isso fizer parte do pedido autorizado. Acrescentar segurança, web e dados conforme impacto. Pedido só de plano ou revisão termina nesse entregável. Não chamar outros orquestradores em cadeia.
 
 ## Executar dentro da autorização
 
@@ -40,6 +43,7 @@ Para bugs, diagnosticar → construir → verificar. Para features, especificar 
 - Não fazer force-push, apagar dados ou reverter trabalho alheio. Isolar experiências reversíveis e preservar referência de comparação.
 - Trabalhar sequencialmente por padrão. Delegar somente se permitido pelas instruções atuais e com ferramentas disponíveis; dividir partes independentes, definir arquivos e contratos, integrar e testar. Sem subagentes, fazer as verificações sequencialmente e informar a limitação.
 - Não atualizar a própria skill ou baixar novas instruções durante uma feature. Atualizações do KW são mudanças separadas, com revisão de origem, licença e diff.
+- Trabalhar em lotes verificáveis e manter tempo para testes e checkpoint. Limite de contexto/uso desconhecido permanece desconhecido. Nunca reduzir escopo silenciosamente ou marcar integração indisponível como concluída; usar a matriz de evidências em `recursos.md`.
 
 ## Concluir com evidência
 
