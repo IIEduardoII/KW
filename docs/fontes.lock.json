@@ -1,0 +1,376 @@
+{
+  "schema_version": 1,
+  "consulted_on": "2026-12-06",
+  "method": "GitHub connector: metadata, commit listing, READMEs pinned to commits, selected skill and license files. Web discovery for candidates. No upstream installers or tests executed.",
+  "scope_limit": "Broad targeted survey, not exhaustive GitHub search; no historical package available for file-by-file comparison.",
+  "repositories": [
+    {
+      "repo": "mattpocock/skills",
+      "commit": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
+      "commit_date": "2026-12-06T19:35:34Z",
+      "readme_blob": "f7038f139299985eea6c3e18398dbafb379a0010",
+      "readme_url": "https://github.com/mattpocock/skills/blob/3e16bfae7f8810fc16e49adce5e7fe0773c79762/README.md",
+      "archived": false,
+      "read_ok": true
+    },
+    {
+      "repo": "addyosmani/agent-skills",
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "commit_date": "2026-12-03T05:46:18Z",
+      "readme_blob": "0cf437f9e6a40e764b01bd1a9716ffa2a1dc07ed",
+      "readme_url": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/README.md",
+      "archived": false,
+      "read_ok": true
+    },
+    {
+      "repo": "obra/superpowers",
+      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "commit_date": "2026-11-03T22:17:07Z",
+      "readme_blob": "c5bb59fdaf17ba154e803c549cd71a73ef36c24b",
+      "readme_url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/README.md",
+      "archived": false,
+      "read_ok": true
+    },
+    {
+      "repo": "vercel-labs/agent-skills",
+      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+      "commit_date": "2026-11-20T19:19:46Z",
+      "readme_blob": "396ef38284797174c737942a9cc84fc09680b705",
+      "readme_url": "https://github.com/vercel-labs/agent-skills/blob/5a37a6329fbad3666c3207392a6a7c0110e92efb/README.md",
+      "archived": false,
+      "read_ok": true
+    },
+    {
+      "repo": "trailofbits/skills",
+      "commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
+      "commit_date": "2026-11-12T17:48:47Z",
+      "readme_blob": "d50f304e4e09dc7d86dee6faabab6e4b8b2e722d",
+      "readme_url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/README.md",
+      "archived": false,
+      "read_ok": true
+    },
+    {
+      "repo": "workersio/skills",
+      "commit": "0e3950fc7b284db4f6b317e48bcb99edd2c1e3bb",
+      "commit_date": "2026-05-21T20:18:57Z",
+      "readme_blob": "42bdc5fd67beab346211176adf9baeb64f2734b0",
+      "readme_url": "https://github.com/workersio/skills/blob/0e3950fc7b284db4f6b317e48bcb99edd2c1e3bb/README.md",
+      "archived": false,
+      "read_ok": true
+    },
+    {
+      "repo": "upstash/context7",
+      "commit": "1a77754d9e40ecf82849bd55bd5917dc2116cf1c",
+      "commit_date": "2026-12-06T11:07:55Z",
+      "readme_blob": "4c806dab8b5b7852523be8f07282c0ee134eb8f2",
+      "readme_url": "https://github.com/upstash/context7/blob/1a77754d9e40ecf82849bd55bd5917dc2116cf1c/README.md",
+      "archived": false,
+      "read_ok": true
+    },
+    {
+      "repo": "microsoft/playwright-mcp",
+      "commit": "1c3292069e5e04b6f206734eaa64464c6fc10cea",
+      "commit_date": "2026-12-01T22:33:59Z",
+      "readme_blob": "b795ee384b19033ac6b5deea83f2b5352ea3c68f",
+      "readme_url": "https://github.com/microsoft/playwright-mcp/blob/1c3292069e5e04b6f206734eaa64464c6fc10cea/README.md",
+      "archived": false,
+      "read_ok": true
+    },
+    {
+      "repo": "Fission-AI/OpenSpec",
+      "commit": "7413e4142d8e1639f03dd718f654b771cc2b874d",
+      "commit_date": "2026-12-03T00:00:58Z",
+      "readme_blob": "2b0de6a451eada6930a01a7f2cf63d863e5759db",
+      "readme_url": "https://github.com/Fission-AI/OpenSpec/blob/7413e4142d8e1639f03dd718f654b771cc2b874d/README.md",
+      "archived": false,
+      "read_ok": true
+    },
+    {
+      "repo": "github/spec-kit",
+      "commit": "be0c8d65066b576ddf734ea7a58db0b45c0e0b0f",
+      "commit_date": "2026-12-04T19:53:17Z",
+      "readme_blob": "a4ea4f520add603de250c59f96037f0eb7be46e5",
+      "readme_url": "https://github.com/github/spec-kit/blob/be0c8d65066b576ddf734ea7a58db0b45c0e0b0f/README.md",
+      "archived": false,
+      "read_ok": true
+    },
+    {
+      "repo": "openai/plugins",
+      "commit": "981b02c0c44058b595f3b4180002c3ae3c806d40",
+      "commit_date": "2026-11-18T19:14:24Z",
+      "readme_blob": "e901b40b9d643a5f878157158759fa0a6d3e2909",
+      "readme_url": "https://github.com/openai/plugins/blob/981b02c0c44058b595f3b4180002c3ae3c806d40/README.md",
+      "archived": false,
+      "read_ok": true
+    },
+    {
+      "repo": "openai/codex-security",
+      "commit": "e1f87a90c2ec790d06a788683d43b2a93a28199e",
+      "commit_date": "2026-12-06T10:07:13Z",
+      "readme_blob": "ee49ee56fb26362a3972b1f55e03361a5b77880f",
+      "readme_url": "https://github.com/openai/codex-security/blob/e1f87a90c2ec790d06a788683d43b2a93a28199e/README.md",
+      "archived": false,
+      "read_ok": true
+    },
+    {
+      "repo": "NVIDIA/SkillSpector",
+      "commit": "9af01233e8f77a83c230829787e243e56d5c24e7",
+      "commit_date": "2026-12-04T09:47:36Z",
+      "readme_blob": "8ec2e9ced08ca1305c908126002e6c1be60394b7",
+      "readme_url": "https://github.com/NVIDIA/SkillSpector/blob/9af01233e8f77a83c230829787e243e56d5c24e7/README.md",
+      "archived": false,
+      "read_ok": true
+    },
+    {
+      "repo": "mattiasgeniar/offline-first-pwa",
+      "commit": "295ccd331bf58428f39d306e1e5e385b6b9eea73",
+      "commit_date": "2026-08-19T13:48:55Z",
+      "readme_blob": "2d3e36e65b2b874c0a5ab80f2578a8985fa0d9d7",
+      "readme_url": "https://github.com/mattiasgeniar/offline-first-pwa/blob/295ccd331bf58428f39d306e1e5e385b6b9eea73/README.md",
+      "archived": false,
+      "read_ok": true
+    },
+    {
+      "repo": "agentskills/agentskills",
+      "commit": "83021e2be457a9b6679148719c1f6074f0ad975e",
+      "commit_date": "2026-11-04T19:47:24Z",
+      "readme_blob": "247e4a18e908d3bf27092f886f25c2515d84ecbc",
+      "readme_url": "https://github.com/agentskills/agentskills/blob/83021e2be457a9b6679148719c1f6074f0ad975e/README.md",
+      "archived": false,
+      "read_ok": true
+    },
+    {
+      "repo": "anthropics/skills",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "commit_date": "2026-12-04T17:28:56Z",
+      "readme_blob": "4171c2c9eba15bf2bdefb496d941ba559368438b",
+      "readme_url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/README.md",
+      "archived": false,
+      "read_ok": true
+    },
+    {
+      "repo": "openai/skills",
+      "commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "commit_date": "2026-06-24T02:36:12Z",
+      "readme_blob": "c205d307226b98189c28cbcce6ff792cbb7b2d05",
+      "readme_url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/README.md",
+      "archived": false,
+      "read_ok": true
+    },
+    {
+      "repo": "OthmanAdi/planning-with-files",
+      "commit": "130035dd645a8bf99008d07e9585680996b2067f",
+      "commit_date": "2026-12-06T21:23:35Z",
+      "readme_blob": "8715461739ea7f24cc1c0eb1bb4aa171a4c50876",
+      "readme_url": "https://github.com/OthmanAdi/planning-with-files/blob/130035dd645a8bf99008d07e9585680996b2067f/README.md",
+      "archived": false,
+      "read_ok": true
+    },
+    {
+      "repo": "gsd-build/get-shit-done",
+      "commit": "bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815",
+      "commit_date": "2026-05-31T13:34:35Z",
+      "readme_blob": "6232a8c42bbdcd0ad5f290c41806c2728c68d194",
+      "readme_url": "https://github.com/gsd-build/get-shit-done/blob/bdcaab2c752d9a33a1a1ca9acf3a3c81fb991815/README.md",
+      "archived": true,
+      "read_ok": true
+    },
+    {
+      "repo": "oraios/serena",
+      "commit": "ea2578fd3a9e4c6e4ecd6ecabca5b303a5621950",
+      "commit_date": "2026-12-04T10:19:47Z",
+      "readme_blob": "3370ac7db89c5d89599f869335056e35210058a1",
+      "readme_url": "https://github.com/oraios/serena/blob/ea2578fd3a9e4c6e4ecd6ecabca5b303a5621950/README.md",
+      "archived": false,
+      "read_ok": true
+    },
+    {
+      "repo": "yamadashy/repomix",
+      "commit": "597d8773d6e8dd21203df1da02b9f17b957a4dd9",
+      "commit_date": "2026-12-06T08:27:46Z",
+      "readme_blob": "bd15b4e0fb58083337dca47c4adc1fdf11c71c0a",
+      "readme_url": "https://github.com/yamadashy/repomix/blob/597d8773d6e8dd21203df1da02b9f17b957a4dd9/README.md",
+      "archived": false,
+      "read_ok": true
+    },
+    {
+      "repo": "promptfoo/promptfoo",
+      "commit": "46ab896be07a04c50dc6d6fa80c9ab315439a825",
+      "commit_date": "2026-12-06T21:39:23Z",
+      "readme_blob": "2a56017c2609e3a92d7d5539147c9c7e620a3420",
+      "readme_url": "https://github.com/promptfoo/promptfoo/blob/46ab896be07a04c50dc6d6fa80c9ab315439a825/README.md",
+      "archived": false,
+      "read_ok": true
+    },
+    {
+      "repo": "open-gsd/gsd-core",
+      "commit": "83b92aad12b749ba23e511264956f2d7d7131434",
+      "commit_date": "2026-12-06T21:25:27Z",
+      "readme_blob": "82770333164cd599dfa2f1ee44cc66997913cc40",
+      "readme_url": "https://github.com/open-gsd/gsd-core/blob/83b92aad12b749ba23e511264956f2d7d7131434/README.md",
+      "archived": false,
+      "read_ok": true
+    },
+    {
+      "repo": "gastownhall/beads",
+      "commit": "c9d5848a9f844883f269ec59442bb95a0fdc5311",
+      "commit_date": "2026-12-01T06:33:16Z",
+      "readme_blob": "a0885754b72a9a9bddf8a7f9e412c27b63696051",
+      "readme_url": "https://github.com/gastownhall/beads/blob/c9d5848a9f844883f269ec59442bb95a0fdc5311/README.md",
+      "archived": false,
+      "read_ok": true
+    }
+  ],
+  "inspected_files": [
+    {
+      "repo": "mattpocock/skills",
+      "path": "skills/engineering/tdd/SKILL.md",
+      "commit": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
+      "blob": "01eadaa34e7c9a63a67d6dc3cce1cc81b0e49985",
+      "url": "https://github.com/mattpocock/skills/blob/3e16bfae7f8810fc16e49adce5e7fe0773c79762/skills/engineering/tdd/SKILL.md",
+      "status": "INSPECIONADO"
+    },
+    {
+      "repo": "mattpocock/skills",
+      "path": "skills/engineering/implement/SKILL.md",
+      "commit": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
+      "blob": "0bdad7612a70fdf6f6dbd7be50eac9f6969a2318",
+      "url": "https://github.com/mattpocock/skills/blob/3e16bfae7f8810fc16e49adce5e7fe0773c79762/skills/engineering/implement/SKILL.md",
+      "status": "INSPECIONADO"
+    },
+    {
+      "repo": "mattpocock/skills",
+      "path": "skills/engineering/diagnosing-bugs/SKILL.md",
+      "commit": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
+      "blob": "d039541ddd1c46e6ddbd662fe99d49b686fc5e12",
+      "url": "https://github.com/mattpocock/skills/blob/3e16bfae7f8810fc16e49adce5e7fe0773c79762/skills/engineering/diagnosing-bugs/SKILL.md",
+      "status": "INSPECIONADO"
+    },
+    {
+      "repo": "mattpocock/skills",
+      "path": "skills/productivity/handoff/SKILL.md",
+      "commit": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
+      "blob": "d71825f2bcfb10e2f60ef00866952c9d28213584",
+      "url": "https://github.com/mattpocock/skills/blob/3e16bfae7f8810fc16e49adce5e7fe0773c79762/skills/productivity/handoff/SKILL.md",
+      "status": "INSPECIONADO"
+    },
+    {
+      "repo": "mattpocock/skills",
+      "path": "skills/engineering/code-review/SKILL.md",
+      "commit": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
+      "blob": "6a5906e2d1592602aee7f72e4d36f9f52e5ad6d0",
+      "url": "https://github.com/mattpocock/skills/blob/3e16bfae7f8810fc16e49adce5e7fe0773c79762/skills/engineering/code-review/SKILL.md",
+      "status": "INSPECIONADO"
+    },
+    {
+      "repo": "mattpocock/skills",
+      "path": "skills/engineering/codebase-design/SKILL.md",
+      "commit": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
+      "blob": "3f63c8146dd2604b419c929e9876b90c30d410e9",
+      "url": "https://github.com/mattpocock/skills/blob/3e16bfae7f8810fc16e49adce5e7fe0773c79762/skills/engineering/codebase-design/SKILL.md",
+      "status": "INSPECIONADO"
+    },
+    {
+      "repo": "mattpocock/skills",
+      "path": "LICENSE",
+      "commit": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
+      "blob": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+      "url": "https://github.com/mattpocock/skills/blob/3e16bfae7f8810fc16e49adce5e7fe0773c79762/LICENSE",
+      "status": "INSPECIONADO"
+    },
+    {
+      "repo": "addyosmani/agent-skills",
+      "path": "skills/security-and-hardening/SKILL.md",
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "blob": "03e427de05f2780d7b4618542be9ed1c03ea84a9",
+      "url": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/security-and-hardening/SKILL.md",
+      "status": "INSPECIONADO"
+    },
+    {
+      "repo": "addyosmani/agent-skills",
+      "path": "skills/accessibility-engineering/SKILL.md",
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "blob": "6ac467875c614a3354a4df1afa432ab02d4bc705",
+      "url": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/accessibility-engineering/SKILL.md",
+      "status": "INSPECIONADO"
+    },
+    {
+      "repo": "addyosmani/agent-skills",
+      "path": "LICENSE",
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "blob": "d67778ada6b9cda6227e9130da182c13e73c8b2e",
+      "url": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/LICENSE",
+      "status": "INSPECIONADO"
+    },
+    {
+      "repo": "obra/superpowers",
+      "path": "skills/verification-before-completion/SKILL.md",
+      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "blob": "7d45333cc4a49c57a80df6c1fe2fa777a207afbc",
+      "url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/verification-before-completion/SKILL.md",
+      "status": "INSPECIONADO"
+    },
+    {
+      "repo": "obra/superpowers",
+      "path": "LICENSE",
+      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "blob": "abf0390320aa14406af7a520b9b0739fdda9bf08",
+      "url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/LICENSE",
+      "status": "INSPECIONADO"
+    },
+    {
+      "repo": "workersio/skills",
+      "path": "plugins/wio/skills/wio/SKILL.md",
+      "commit": "0e3950fc7b284db4f6b317e48bcb99edd2c1e3bb",
+      "blob": "6d817a4baa61c71d3785e51de653687edb1c0ccb",
+      "url": "https://github.com/workersio/skills/blob/0e3950fc7b284db4f6b317e48bcb99edd2c1e3bb/plugins/wio/skills/wio/SKILL.md",
+      "status": "INSPECIONADO"
+    },
+    {
+      "repo": "workersio/skills",
+      "path": "LICENSE",
+      "commit": "0e3950fc7b284db4f6b317e48bcb99edd2c1e3bb",
+      "blob": "09da95f1a744ab0dcf02b76236d18a88c8b01ccc",
+      "url": "https://github.com/workersio/skills/blob/0e3950fc7b284db4f6b317e48bcb99edd2c1e3bb/LICENSE",
+      "status": "INSPECIONADO"
+    },
+    {
+      "repo": "trailofbits/skills",
+      "path": "plugins/differential-review/skills/differential-review/SKILL.md",
+      "commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
+      "blob": "536e9258092876017b098f1712a92e7d06bb1480",
+      "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/differential-review/skills/differential-review/SKILL.md",
+      "status": "INSPECIONADO"
+    },
+    {
+      "repo": "trailofbits/skills",
+      "path": "LICENSE",
+      "commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
+      "blob": "3b7b82d0da2db857eda1a798dbd908ea136f07b5",
+      "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/LICENSE",
+      "status": "INSPECIONADO"
+    },
+    {
+      "repo": "mattiasgeniar/offline-first-pwa",
+      "path": "SKILL.md",
+      "commit": "295ccd331bf58428f39d306e1e5e385b6b9eea73",
+      "blob": "370ab5b2c195b94b2a5c7d366381ab538f82abf1",
+      "url": "https://github.com/mattiasgeniar/offline-first-pwa/blob/295ccd331bf58428f39d306e1e5e385b6b9eea73/SKILL.md",
+      "status": "INSPECIONADO"
+    }
+  ],
+  "redirects": [
+    {
+      "requested": "steveyegge/beads",
+      "canonical": "gastownhall/beads",
+      "reason": "get_repo returned canonical owner; old path file reads failed"
+    },
+    {
+      "requested": "gsd-build/get-shit-done",
+      "canonical": "open-gsd/gsd-core",
+      "reason": "archived README points to new active home"
+    }
+  ],
+  "integrations_executed": [],
+  "cloud_homologation": "NOT_EXECUTED"
+}
