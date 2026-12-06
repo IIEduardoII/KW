@@ -45,6 +45,15 @@ Para bugs, diagnosticar → construir → verificar. Para features, especificar 
 - Não atualizar a própria skill ou baixar novas instruções durante uma feature. Atualizações do KW são mudanças separadas, com revisão de origem, licença e diff.
 - Trabalhar em lotes verificáveis e manter tempo para testes e checkpoint. Limite de contexto/uso desconhecido permanece desconhecido. Nunca reduzir escopo silenciosamente ou marcar integração indisponível como concluída; usar a matriz de evidências em `recursos.md`.
 
+## Custo adicional obrigatório: R$ 0,00
+
+- Tratar custo zero como requisito bloqueador em desenvolvimento, testes, CI/CD, hospedagem, armazenamento, modelos, notificações e integrações, inclusive Muse/WhatsApp.
+- Usar somente recursos incluídos no plano atual ou modalidades gratuitas cuja aplicabilidade tenha sido confirmada para a operação. Não presumir gratuidade por existir assinatura, chave de API, saldo pré-pago, crédito promocional ou free tier.
+- Não contratar, comprar créditos, ativar recarga automática, reset pago, upgrade, consumo excedente ou infraestrutura cobrada. Não escolher operação que consuma créditos comprados para continuar além da franquia.
+- Se a franquia acabar, a gratuidade não puder ser confirmada ou houver risco de cobrança automática, pausar a operação afetada, salvar estado e informar a limitação. Continuar somente partes independentes comprovadamente sem custo adicional.
+- Alterar essa restrição somente com pedido explícito do usuário para o recurso/serviço e orçamento definidos. Um pedido genérico de desenvolver, implantar, acelerar ou enviar status não autoriza gasto.
+- O KW não controla faturamento do host. Instruções não adicionam confirmação de cobrança à plataforma e não impedem desconto automático de créditos já disponíveis. Antes de execução prolongada, orientar a conferência dos controles de uso/faturamento; não afirmar que a conta foi protegida ou alterada sem evidência. Se a plataforma sinalizar fim da franquia, interromper trabalho novo e registrar a retomada.
+
 ## Concluir com evidência
 
 1. Conferir critérios contra o estado final, incluindo arquivos novos e mudanças locais.
