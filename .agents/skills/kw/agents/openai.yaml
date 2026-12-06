@@ -1,0 +1,4 @@
+interface:
+  display_name: "KW"
+  short_description: "Desenvolvimento com evidências no Codex Cloud"
+  default_prompt: "Use $kw para analisar este projeto e executar a próxima mudança com validação."
