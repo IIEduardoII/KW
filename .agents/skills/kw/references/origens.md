@@ -1,6 +1,8 @@
 # Origens, atribuições e limites
 
-KW 0.1.0 é uma edição adaptada e curada para Eduardo Camilo, com implementação própria em português e uso pretendido no Codex Cloud. Não é produto oficial dos autores abaixo, não implica endosso e não é cópia integral de suas coleções.
+KW 0.2.0 é uma edição adaptada e curada para Eduardo Camilo, com implementação própria em português e uso pretendido no Codex Cloud. Não é produto oficial dos autores abaixo, não implica endosso e não é cópia integral de suas coleções.
+
+O protocolo de recursos, o inventário executável e os módulos de design e implantação/operação acrescentados na edição 0.2.0 são implementações KW. Orientações de host e implantação foram conferidas em documentação oficial; nenhuma ferramenta de terceiro foi incorporada automaticamente.
 
 ## Práticas adaptadas sob MIT
 
