@@ -1,26 +1,30 @@
 {
   "schema_version": 1,
   "name": "kw",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "files_sha256": {
-    "SKILL.md": "8f664e914e4dace605a8e562c80b9754667547de17181e6a9b88e395b9aa7b3f",
+    "SKILL.md": "00e9adf827faa7218e3dd61ae3e266aa3a637b6ff7eaf56ab41e2a331a3ac745",
     "agents/openai.yaml": "b46e19eec278b826feab9e557083676624912025a59e2df368e41a2c5676507e",
-    "assets/estado.md": "b4109de3034bee588b46df9498380a231fc270560534c2a985e7f21662a07779",
+    "assets/estado.md": "dce26bfb99c5c5261a427ec363aeec8aeac71de408c8ab722c2ac12fa3cb4839",
     "licenses/Addy-Osmani.txt": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
     "licenses/KW.txt": "94b6c83091638c7c3cb0f29a6e4ddfd07da878bf1a0cb8da32af6379457af2b5",
     "licenses/Matt-Pocock.txt": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
     "licenses/Superpowers.txt": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
     "licenses/workers-io.txt": "93007670146158492f733326c61e92eaba349b24e56cf584526122b2eeb3295c",
-    "references/cloud.md": "ebd1bc9b2c60834c71d6f69b1e5b5d4b69fa1d6f743393caa3143aaf75a814a9",
+    "references/cloud.md": "28f2e6afe12884daa759af6490d806da72858fc1e802b8440f0ea906e6002a48",
     "references/construir.md": "52cc319146a6da446376bac2c1218d0546608e8ddb4dea438e79a18ba7b76803",
-    "references/continuidade.md": "340781549608e79420573e6b2750335906b389c881a78f95f53a927035f64caa",
+    "references/continuidade.md": "85fcbca69d47c8127fc360ffe8e4f061a70b355724f320cde83357111109c850",
     "references/dados.md": "8b62b769c256fe6023e2d74af50aa3429dff7df37181f059f3c5a1a6722bcff5",
+    "references/design.md": "e3004ffaeb7b8220a49e7cfc6a6e57d3139d5bde5dde069d992fa1e7a8304d6a",
     "references/diagnosticar.md": "07caa11af4c0f191bc2e0e4048bbd00dc6547ce39747f6b2e4a5b10f566f01a1",
-    "references/especificar.md": "205be6fb31aebe9f71cb551c51c265aa0f60b5f6a4e879ed6ab2c6eea0566e6d",
-    "references/origens.md": "46e49340bfbd20d758cca6aff95464f7104e2302a1c1ff030665f24db3ee56a9",
+    "references/especificar.md": "d8465b829fd2ccd188a1a18a9133e6d2a4b03c6c039ebb73c16511a465674ae9",
+    "references/implantar.md": "9750646a4d0cde7b003198af5980769f099e0731ce80421c75cdf753fe63c51c",
+    "references/origens.md": "c9b8325d2a1ee238cab818cf74f14ba3688f284106485361374ef427a6bff1c8",
+    "references/recursos.md": "dc7c5f50bceae7c9ba492ee212e83dfd11bc1aad329c36c7384943e00e122b0e",
     "references/revisar.md": "1207ca2cd262f635b0cdbf2628ff7de8bf8b799fbc99638977133a37f0ddd466",
     "references/seguranca.md": "71eca0c2e507548e0a9deaaff7d3a44443829bfce0314db2f0126c83296eaf68",
     "references/verificar.md": "4f42b1366e889251a67d5c61127de4f8fb9bccf56150d325fe6d100a414424e3",
-    "references/web.md": "810b5cd399bf023270d781de3b8671c2bec2120d13836f0e5ded3d29c6b87025"
+    "references/web.md": "810b5cd399bf023270d781de3b8671c2bec2120d13836f0e5ded3d29c6b87025",
+    "scripts/preflight.py": "faf770c4baceb50e9dca215de338952026d3adb7a0d9896c208cf4533272a474"
   }
 }
