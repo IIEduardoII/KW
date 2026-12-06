@@ -3,7 +3,7 @@
   "name": "kw",
   "version": "0.2.0",
   "files_sha256": {
-    "SKILL.md": "00e9adf827faa7218e3dd61ae3e266aa3a637b6ff7eaf56ab41e2a331a3ac745",
+    "SKILL.md": "0cc523cf8f292c97940bf333327044ee9a9660fe09b70fdcb5a68568992f79d7",
     "agents/openai.yaml": "b46e19eec278b826feab9e557083676624912025a59e2df368e41a2c5676507e",
     "assets/estado.md": "dce26bfb99c5c5261a427ec363aeec8aeac71de408c8ab722c2ac12fa3cb4839",
     "licenses/Addy-Osmani.txt": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
