@@ -1,4 +1,27 @@
-# Validação KW 0.1.0
+# Validação KW 0.2.0
+
+Data: 06/12/2026. Validação em ambiente local Linux/Python de preparação, sem sessão Codex Cloud do usuário.
+
+| Verificação atual | Resultado | Evidência e limite |
+| --- | --- | --- |
+| Frontmatter | PASSOU | Validador de criação: `Skill is valid!` |
+| Manifesto e links | PASSOU | `python3 scripts/validate.py`: 23 arquivos de payload; integridade confirmada antes e depois dos testes |
+| Instalador | PASSOU | `python3 scripts/test_install.py`: 8 testes, preservação/backup/recuperação e recusa de fontes/destinos inválidos |
+| Inventário de capacidades | PASSOU | `python3 scripts/test_preflight.py`: 4 testes, incluindo ferramentas ausentes, cota desconhecida e ausência de execução externa/leitura de conteúdo/conexão |
+| Inventário no ambiente de preparação | EXECUTADO | Script identificou CLIs locais e manteve daemon, browser utilizável, rede, serviços e cotas como não verificados/desconhecidos |
+| Fluxo KW em cenário de recursos limitados | PASSOU no exercício documental | Contexto separado: PWA com sync/migração, sessão curta, sem código/Docker/browser/rede/servidor e sem cota informada. Resposta separou roteiro possível de verificações não executadas e não prometeu deploy |
+| Docker/browser/servidor real | NÃO EXECUTADO | Inventário não executa ferramentas detectadas; não houve build, deploy, jornada visual nem restauração real |
+| Descoberta nativa no Codex Cloud | NÃO EXECUTADO | Requer sessão no host do usuário |
+
+Os quatro testes novos cobrem: CLI detectada sem inferir daemon/browser funcionando; ferramentas ausentes sem cota inventada; inventário sem ler conteúdo de arquivos, rodar subprocessos ou abrir socket; recusa de projeto inexistente sem criá-lo. Não constituem auditoria universal de segurança nem certificação do host.
+
+O cenário documental recebeu somente a skill, o pedido e as limitações, sem gabarito. Indicou revisão do projeto como próximo passo, preservou cota como desconhecida e listou critérios de container, Nginx, offline, migração, restauração e publicação. Não executou comandos externos nem alterou arquivos. Isso exercita o roteamento e o tratamento de bloqueios nesse caso; não comprova execução real das etapas ou generalização para qualquer projeto.
+
+O manifesto detecta divergência do payload, mas não atesta autoria/autenticidade por assinatura. Testes de instalação continuam sequenciais e não cobrem concorrência ou interrupção abrupta. Os limites do registro anterior permanecem aplicáveis.
+
+## Registro anterior — KW 0.1.0
+
+O conteúdo abaixo preserva resultados da primeira edição, inclusive contagens antigas. Não é evidência de execução de aplicação ou deploy na edição atual.
 
 Data: 06/12/2026. Ambiente local de preparação: Linux, Python 3.12. Não confundir com uma sessão Codex Cloud do usuário.
 
