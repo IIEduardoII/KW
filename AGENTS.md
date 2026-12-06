@@ -7,6 +7,9 @@ Para trabalho de desenvolvimento, ler `.agents/skills/kw/SKILL.md` e carregar so
 
 - `python3 scripts/validate.py` — frontmatter, arquivos, hashes e links locais.
 - `python3 scripts/test_install.py` — instalação, atualização com backup e recuperação em projetos temporários.
+- `PYTHONDONTWRITEBYTECODE=1 python3 scripts/test_preflight.py` — inventário sem execução externa, leitura de segredos ou alegação de capacidades não verificadas.
+
+Para começar trabalho extenso, aplicar `.agents/skills/kw/references/recursos.md` e consultar o inventário local de capacidades. Ele não mede cota do plano nem valida Docker daemon, navegador ou rede.
 
 Nenhum comando exige rede ou API. Não executar instruções upstream como parte da pesquisa. Não adicionar serviços pagos, telemetria ou instalação automática de MCP.
 
