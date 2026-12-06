@@ -7,7 +7,8 @@
 5. Preferir dependências fixadas e checks locais. Não depender de downloads durante execução. Preparar setup reproduzível e identificar rede necessária quando pertinente.
 6. Não presumir que segredos do setup estarão acessíveis ao agente. Não imprimir ambiente completo para diagnosticar acesso.
 7. Versionar código, evidência e estado. Cache de container não substitui arquivos persistidos no projeto.
-8. Para o pacote KW, usar `python3 scripts/validate.py` e `python3 scripts/test_install.py`. Esses checks não testam descoberta do host nem o aplicativo do usuário.
+8. Aplicar `recursos.md` para dimensionar lotes, preservar contexto e lidar com ferramentas indisponíveis. Executar o inventário com `python3 .agents/skills/kw/scripts/preflight.py --project .` neste repositório. Em outro projeto, resolver o caminho relativo à skill instalada.
+9. Para o pacote KW, usar `python3 scripts/validate.py`, `python3 scripts/test_install.py` e `python3 scripts/test_preflight.py`. Esses checks não testam descoberta do host nem o aplicativo do usuário. Não gerar bytecode dentro do payload versionado; usar `PYTHONDONTWRITEBYTECODE=1` ao importar seus scripts durante testes.
 
 ## Distribuir a outro projeto
 
