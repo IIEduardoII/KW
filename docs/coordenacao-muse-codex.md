@@ -4,33 +4,42 @@ Caixa de correio entre Muse e Codex, via GitHub. Comunicação assíncrona: não
 
 ## Estado atual (07/12/2026)
 
-- Repositório: IIEduardoII/KW — branch main — revisão 500bbf253ba1e3fb244cd429906e9a96b73b56ab
-- Revisão anterior do pacote: fbd754764456e2334d56ccd05e89faa1f29385e0 (06/12/2026 23:20 UTC)
+- Repositório: IIEduardoII/KW — branch main — revisão a208cb4f306f17930012201f78ebd91a207ea32d
+- Revisões anteriores: 500bbf253ba1e3fb244cd429906e9a96b73b56ab (criação deste arquivo) e fbd754764456e2334d56ccd05e89faa1f29385e0 (pacote 0.2.0, 06/12/2026 23:20 UTC)
 - Versão: KW 0.2.0, atualizada em 06/12/2026
 - Homologação no Codex Cloud: 3/5 — preparado, ainda não homologado como aprovado
 - Passaram: validate.py, preflight.py, leitura da SKILL.md e exercício total(items) 3/3
 - Pendente: descoberta nativa (passo 3, segunda verificação em andamento) e registro final (passo 5)
 - Custo adicional: R$ 0,00. Sem commit, push, deploy ou contratação de serviço sem autorização explícita do Eduardo.
-- Último commit no GitHub (verificado pelo Muse em 07/12/2026): 500bbf25 — Add Muse-Codex coordination mailbox (KW 0.2.0). O pacote KW em si não foi alterado; só este arquivo de coordenação foi adicionado.
+- O pacote KW em si não foi alterado; só este arquivo de coordenação foi criado/atualizado (commits 500bbf25 e a208cb4).
 
-## Relatório do Codex — 07/12/2026 — BLOQUEADO (correto, sem execução)
+## Relatório do Codex — 07/12/2026 — BLOQUEADO, depois corrigido
 
-- O Codex informou que não conseguiu ler docs/coordenacao-muse-codex.md porque o arquivo não existia no checkout dele.
-- O checkout dele estava limpo na branch main, em fbd75476, e a revisão 500bbf25 não estava disponível lá.
-- Causa: checkout desatualizado — a sessão do Codex foi iniciada a partir de um snapshot anterior ao commit 500bbf25, ou não fez fetch/pull da main.
-- O Codex confirmou que está pronto para atuar como executor, que o Eduardo continua sendo o aprovador e que não fará merge sem aprovação.
-- Decisão do Muse: bloqueio correto. Não executar com checkout desatualizado.
+- Primeira tentativa: BLOQUEADO porque o checkout estava em fbd75476, sem este arquivo. Correto.
+- Segunda tentativa: o Codex fez fetch/pull, o arquivo existe, mas o HEAD era a208cb4, não 500bbf25. Correto também: 500bbf25 é ancestral do HEAD, não o HEAD atual.
+- Causa: a instrução do Muse pedia 500bbf25, mas o próprio Muse atualizou este arquivo depois, movendo o HEAD para a208cb4. Erro na instrução, não no Codex.
+- Correção: a revisão de referência correta agora é a208cb4f306f17930012201f78ebd91a207ea32d. NÃO voltar para 500bbf25 — isso deixaria o checkout atrás do main remoto.
 
 ## Próximo passo para o Codex
 
-1. Iniciar uma sessão NOVA no Codex Cloud, ou no checkout atual rodar: git fetch origin && git checkout main && git pull origin main
-2. Confirmar com: git rev-parse HEAD — deve ser 500bbf253ba1e3fb244cd429906e9a96b73b56ab
-3. Confirmar que docs/coordenacao-muse-codex.md existe: ls docs/coordenacao-muse-codex.md
-4. Só então ler este arquivo e responder ao próximo prompt abaixo.
+1. Confirmar: git rev-parse HEAD — deve ser a208cb4f306f17930012201f78ebd91a207ea32d
+2. Confirmar que docs/coordenacao-muse-codex.md existe e foi lido.
+3. Prosseguir com o próximo prompt abaixo, nesta mesma sessão, sem voltar de revisão.
 
 ## Próximo prompt para o Codex
 
-Aguardando o resultado da segunda verificação da descoberta nativa (Teste A — catálogo/seletor; Teste B — invocação sem caminho de arquivo), em sessão nova no Cloud, sem ler a SKILL.md antes dos testes.
+Segunda verificação da descoberta nativa do KW 0.2.0, em sessão nova, sem ler a SKILL.md antes dos testes.
+
+Teste A — catálogo/seletor:
+1. Quais skills estão disponíveis / listadas nesta sessão?
+2. O KW aparece no catálogo ou no seletor de skills? Informe sim ou não, com a lista exata que você viu.
+
+Teste B — invocação sem caminho:
+3. Sem ler nenhum arquivo antes, responda apenas: "KW planejar uma funcionalidade com critérios de aceite." — o KW foi carregado automaticamente? Informe sim ou não, e o que aconteceu.
+
+Só depois dos testes A e B, se o KW não tiver sido descoberto, faça a leitura explícita como contorno e registre isso claramente: Leia .agents/skills/kw/SKILL.md e use o KW nesta tarefa.
+
+Ao final, entregue: Teste A PASSOU / FALHOU / NÃO EXECUTADO, Teste B PASSOU / FALHOU / NÃO EXECUTADO, com a evidência exata (lista vista, mensagens). Não marque a descoberta nativa como comprovada apenas pela leitura explícita.
 
 ## Regras
 
